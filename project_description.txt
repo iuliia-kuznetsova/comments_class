@@ -1,0 +1,16 @@
+Comments Classification
+
+Developed a data science solution to classify user comments as toxic or non-toxic using NLP techniques and classical ML models.
+The project addresses real-world applications in content moderation for online stores, where automated detection of negative comments can improve user experience and reduce manual review workload.
+
+Based on a labeled dataset of ~159,000 user comments from the Wikishop online store, I've built and compared three classification models, 
+with the best model (Logistic Regression) achieving 0.79 test F1 score, exceeding the 0.75 target threshold.
+
+Tech stack: Python, Scikit-Learn, CatBoost, NLTK, Pandas, NumPy, Matplotlib, SciPy
+Approach: 
+- exploratory data analysis (class distribution, data quality assessment),
+- text preprocessing (custom Scikit-Learn transformer: regex cleaning, lowercasing, stop word removal, lemmatization),
+- TF-IDF vectorization with hyperparameter tuning,
+- model training and comparison (Complement Naive Bayes, Logistic Regression, CatBoost Classifier) via GridSearchCV,
+- evaluation on test set with F1, precision, recall metrics and confusion matrices,
+- conclusion on model selection prioritizing recall for the toxic class.
